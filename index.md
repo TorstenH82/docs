@@ -1,3 +1,9 @@
+# Legal
+
+[Impressum / Legal Notice](/docs/impressum)
+
+[Nutzungsbedingungen / Terms of Service](/docs/terms)
+
 # Policies
 
 [DABdream](/dabdream/privacypolicy.md)
