@@ -4,7 +4,7 @@ Stand: Dezember 2026
 
 ## 1. Geltungsbereich
 
-Diese Nutzungsbedingungen gelten für alle Apps, die Torsten Uwe Hoffmeister (nachfolgend „Anbieter“, Kontakt siehe [Impressum](impressum.md)) über Google Play oder auf anderem Weg bereitstellt, insbesondere DABdream, DABster, AppSwitcher, APIclient, AirMusic Magic, Audio Focus und tiptoi (nachfolgend „App“).
+Diese Nutzungsbedingungen gelten für alle Apps, die Torsten Uwe Hoffmeister (nachfolgend „Anbieter“, Kontakt siehe [Impressum](impressum.md)) über Google Play oder auf anderem Weg bereitstellt, namentlich DABdream, AppSwitcher und APIclient (nachfolgend „App“).
 
 ## 2. Leistungen
 
@@ -48,7 +48,7 @@ Es gilt das Recht der Bundesrepublik Deutschland. Gegenüber Verbrauchern gilt d
 
 Version: December 2026
 
-1. **Scope.** These terms apply to all apps provided by Torsten Uwe Hoffmeister (the "Provider", contact: see [Legal Notice](impressum.md)), in particular DABdream, DABster, AppSwitcher, APIclient, AirMusic Magic, Audio Focus and tiptoi (the "App").
+1. **Scope.** These terms apply to all apps provided by Torsten Uwe Hoffmeister (the "Provider", contact: see [Legal Notice](impressum.md)), namely DABdream, AppSwitcher and APIclient (the "App").
 2. **Services.** The App is provided in its current version. There is no entitlement to specific features, updates or permanent availability unless expressly agreed. Some features require specific hardware (e.g. DAB+ receivers, head units) or third-party services outside the Provider's control.
 3. **In-app purchases.** Paid content and features (e.g. visualizations) are sold exclusively via Google Play billing. Google is the contracting party for payment; Google Play's terms and refund policies apply in addition. Purchases are tied to the Google account used and can be restored via "Restore purchases" or reinstallation.
 4. **License.** Users receive a simple, non-transferable right to use the App and purchased content for private purposes. Decompiling, modifying, copying or circumventing license mechanisms is not permitted unless expressly allowed by law.

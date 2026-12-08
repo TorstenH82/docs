@@ -6,19 +6,19 @@
 
 # Policies
 
-[DABdream](/dabdream/privacypolicy.md)
+[DABdream](/docs/dabdream/privacypolicy)
 Generated with: https://app-privacy-policy-generator.firebaseapp.com/
 
-[AppSwitcher](/appswitcher/privacypolicy.md)
+[AppSwitcher](/docs/appswitcher/privacypolicy)
 Generated with: https://app-privacy-policy-generator.firebaseapp.com/
 
-[APIclient](/apiclient/privacypolicy.md)
+[APIclient](/docs/apiclient/privacypolicy)
 Generated with: https://app-privacy-policy-generator.firebaseapp.com/
 
-[AirMusic Magic](/airmusic/privacypolicy.md)
+[AirMusic Magic](/docs/airmusic/privacypolicy)
 Generated with: https://app-privacy-policy-generator.firebaseapp.com/
 
-[Audio Focus](/audiofocus/privacypolicy.md)
+[Audio Focus](/docs/audiofocus/privacypolicy)
 Generated with: https://app-privacy-policy-generator.firebaseapp.com/
 
 <!---

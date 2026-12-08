@@ -11,7 +11,7 @@ Deutschland
 ## Kontakt
 
 Telefon: +49 152 04464114
-E-Mail: [E-MAIL-ADRESSE]
+E-Mail: dev.dabdream[at]gmail.com
 
 ## Umsatzsteuer
 
@@ -31,7 +31,7 @@ Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor ei
 
 Torsten Uwe Hoffmeister, software development (sole proprietorship)
 Albrecht-Dürer-Str. 65, 89520 Heidenheim an der Brenz, Germany
-Phone: +49 152 04464114 · Email: [E-MAIL-ADRESSE]
+Phone: +49 152 04464114 · Email: dev.dabdream[at]gmail.com
 
 VAT: Small business under § 19 UStG – no VAT is charged.
 
