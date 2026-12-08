@@ -1,59 +1,42 @@
-## Policy
-**Privacy Policy**
+# AppSwitcher – Privacy Policy / Datenschutzerklärung
 
-TorstenH82 built the AppSwitcher app as a Commercial app. This SERVICE is provided by TorstenH82 and is intended for use as is.
+Effective / Stand: December 2026
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+## 1. Controller / Verantwortlicher
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+TorstenH82 – Torsten Hoffmeister, see [Legal Notice / Impressum](../impressum) · Email: dev.dabdream[at]gmail.com
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at AppSwitcher unless otherwise defined in this Privacy Policy.
+## 2. Summary
 
-**Information Collection and Use**
+AppSwitcher does not require an account and contains no advertising, analytics or tracking. All data the app uses is processed and stored **only on your device**. The developer does not receive or store any personal data from the app.
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+## 3. Data processed on your device
 
-**Log Data**
+| Purpose | Data | Transmitted? |
+|---|---|---|
+| Showing and switching between apps | list of installed apps, recently used apps (usage access) | no |
+| Overlay and system settings | overlay permission, secure settings (if granted) | no |
+| Day/night mode | your location, to calculate sunrise and sunset | no |
+| Your configuration | app selection and settings | no |
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+## 4. Google Play
 
-**Cookies**
+If you install AppSwitcher via Google Play, Google processes data for download, updates, in-app purchases, in-app reviews and crash/performance reports (Android vitals) under the [Google Privacy Policy](https://policies.google.com/privacy). In-app purchases are processed exclusively by Google Play; the developer receives no payment details. Links to external sites (e.g. Ko-fi) open in your browser and are subject to the privacy policies of those sites.
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+## 5. Legal basis
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+Art. 6 (1) (b) GDPR (providing the features you use) and Art. 6 (1) (f) GDPR (secure and stable operation).
 
-**Service Providers**
+## 6. Your rights
 
-I may employ third-party companies and individuals due to the following reasons:
+You have the right to access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR). Because the developer does not store personal data, requests usually concern Google. You may lodge a complaint with a supervisory authority, e.g. the Landesbeauftragter für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+## 7. Changes
 
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+This policy may be updated; the current version is always available on this page. See also the [Terms of Service](../terms).
 
-**Security**
+---
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+## Kurzfassung (Deutsch)
 
-**Links to Other Sites**
-
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
-
-**Children’s Privacy**
-
-I do not knowingly collect personally identifiable information from children. I encourage all children to never submit any personally identifiable information through the Application and/or Services. I encourage parents and legal guardians to monitor their children's Internet usage and to help enforce this Policy by instructing their children never to provide personally identifiable information through the Application and/or Services without their permission. If you have reason to believe that a child has provided personally identifiable information to us through the Application and/or Services, please contact us. You must also be at least 16 years of age to consent to the processing of your personally identifiable information in your country (in some countries we may allow your parent or guardian to do so on your behalf).
-
-**Changes to This Privacy Policy**
-
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
-
-This policy is effective as of 2024-01-12
-
-**Contact Us**
-
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at dev.dabdream[at]gmail.com.
-
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+AppSwitcher benötigt kein Konto und enthält keine Werbung, Analyse- oder Tracking-Dienste. Die Liste installierter und zuletzt genutzter Apps, deine Konfiguration und der Standort (nur für den Tag/Nacht-Modus) werden ausschließlich auf deinem Gerät verarbeitet und nicht übermittelt. Bei Installation über Google Play, In-App-Bewertungen und In-App-Käufen verarbeitet Google Daten nach seiner Datenschutzerklärung. Rechtsgrundlagen: Art. 6 Abs. 1 lit. b und f DSGVO. Du hast die Rechte aus Art. 15–21 DSGVO und ein Beschwerderecht bei einer Aufsichtsbehörde (z. B. LfDI Baden-Württemberg).

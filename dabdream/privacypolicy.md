@@ -1,59 +1,50 @@
-## Policy
-**Privacy Policy**
+# DABdream – Privacy Policy / Datenschutzerklärung
 
-TorstenH82 built the DABdream app as a Commercial app. This SERVICE is provided by TorstenH82 and is intended for use as is.
+Effective / Stand: December 2026
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+## 1. Controller / Verantwortlicher
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+TorstenH82 – Torsten Hoffmeister, see [Legal Notice / Impressum](../impressum) · Email: dev.dabdream[at]gmail.com
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at DABdream unless otherwise defined in this Privacy Policy.
+## 2. Summary
 
-**Information Collection and Use**
+DABdream does not require an account and contains no advertising, analytics or tracking. Your settings, presets, station logos and other app data are stored **only on your device**. The developer does not receive or store any personal data from the app.
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+## 3. Data processed when you use features
 
-**Log Data**
+| Feature | What happens | Data involved |
+|---|---|---|
+| **DAB+ reception** | Audio and metadata are received from your USB DAB+ receiver | processed locally only |
+| **Webradio directory** | Station searches are sent to the public radio-browser.info service (or, if you enter your own RapidAPI key, to the "60k radio stations" directory on RapidAPI) | IP address, search terms (e.g. country, genre), your own API key if used |
+| **Webradio playback** | Streams are loaded directly from the respective radio station's server | IP address, device/player information sent by the network library |
+| **Station logos (RadioDNS)** | When you start the logo import, DNS lookups and downloads are made to RadioDNS and the broadcasters' servers | IP address |
+| **Day/night theme** | Your location is used to calculate sunrise and sunset | processed locally, **not transmitted** |
+| **Phone calls** | Phone state is read to pause playback during calls | processed locally only |
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+These third parties process data under their own privacy policies. The developer has no access to it.
 
-**Cookies**
+## 4. Donation key (to be discontinued)
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+Until in-app purchases replace it, features can be unlocked with a donation key. To create a key you enter your email address and your Ko-fi transaction ID in the Donation Key Generator (hosted on Vercel). The data is used only to create the key once and is not stored afterwards. Donations themselves are processed by Ko-fi and your payment provider (e.g. PayPal) under their privacy policies.
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+## 5. Google Play
 
-**Service Providers**
+If you install DABdream via Google Play, Google processes data for download, updates, in-app purchases and crash/performance reports (Android vitals) under the [Google Privacy Policy](https://policies.google.com/privacy). In-app purchases are processed exclusively by Google Play; the developer receives no payment details.
 
-I may employ third-party companies and individuals due to the following reasons:
+## 6. Legal basis
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+Art. 6 (1) (b) GDPR (providing the features you use) and Art. 6 (1) (f) GDPR (secure and stable operation).
 
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+## 7. Your rights
 
-**Security**
+You have the right to access, rectification, erasure, restriction of processing, data portability and objection (Art. 15–21 GDPR). Because the developer does not store personal data, requests usually concern the third parties named above. You may lodge a complaint with a supervisory authority, e.g. the Landesbeauftragter für den Datenschutz und die Informationsfreiheit Baden-Württemberg.
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+## 8. Changes
 
-**Links to Other Sites**
+This policy may be updated; the current version is always available on this page. See also the [Terms of Service](../terms).
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+---
 
-**Children’s Privacy**
+## Kurzfassung (Deutsch)
 
-I do not knowingly collect personally identifiable information from children. I encourage all children to never submit any personally identifiable information through the Application and/or Services. I encourage parents and legal guardians to monitor their children's Internet usage and to help enforce this Policy by instructing their children never to provide personally identifiable information through the Application and/or Services without their permission. If you have reason to believe that a child has provided personally identifiable information to us through the Application and/or Services, please contact us. You must also be at least 16 years of age to consent to the processing of your personally identifiable information in your country (in some countries we may allow your parent or guardian to do so on your behalf).
-
-**Changes to This Privacy Policy**
-
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
-
-This policy is effective as of 2024-01-12
-
-**Contact Us**
-
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at dev.dabdream[at]gmail.com.
-
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+DABdream benötigt kein Konto und enthält keine Werbung, Analyse- oder Tracking-Dienste. Einstellungen, Presets und Logos werden nur auf deinem Gerät gespeichert; der Entwickler erhält keine personenbezogenen Daten. Beim Webradio-Verzeichnis (radio-browser.info bzw. RapidAPI mit eigenem Schlüssel), beim Abspielen von Streams und beim Logo-Import (RadioDNS) wird deine IP-Adresse an die jeweiligen Anbieter übermittelt. Der Standort wird nur lokal für den Tag/Nacht-Modus verwendet, der Telefonstatus nur lokal zum Pausieren bei Anrufen. Für den Donation Key (wird durch In-App-Käufe ersetzt) werden E-Mail-Adresse und Ko-fi-Transaktions-ID einmalig verarbeitet und nicht gespeichert. Bei Installation über Google Play und In-App-Käufen verarbeitet Google Daten nach seiner Datenschutzerklärung. Rechtsgrundlagen: Art. 6 Abs. 1 lit. b und f DSGVO. Du hast die Rechte aus Art. 15–21 DSGVO und ein Beschwerderecht bei einer Aufsichtsbehörde (z. B. LfDI Baden-Württemberg).
