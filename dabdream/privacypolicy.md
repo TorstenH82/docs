@@ -23,7 +23,7 @@ DABdream does not require an account and contains no advertising, analytics or t
 
 These third parties process data under their own privacy policies. The developer has no access to it.
 
-## 4. Donation key (to be discontinued)
+## 4. Donation key (discontinued)
 
 Until in-app purchases replace it, features can be unlocked with a donation key. To create a key you enter your email address and your Ko-fi transaction ID in the Donation Key Generator (hosted on Vercel). The data is used only to create the key once and is not stored afterwards. Donations themselves are processed by Ko-fi and your payment provider (e.g. PayPal) under their privacy policies.
 
