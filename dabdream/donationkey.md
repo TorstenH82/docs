@@ -1,5 +1,11 @@
 # Donation Key
 
+> **ℹ️ In-app purchase available from version 26.12.12**
+> Starting with DABdream version 26.12.12, features can be unlocked directly in the app via an in-app purchase on Google Play. Existing Donation Keys remain valid.
+>
+> **ℹ️ In-App-Kauf ab Version 26.12.12**
+> Ab DABdream-Version 26.12.12 können Funktionen direkt in der App per In-App-Kauf über Google Play freigeschaltet werden. Bestehende Donation Keys bleiben gültig.
+
 How to get a DABdream Donation Key
 
 ⚠️ Please complete **ALL** the steps described on this page. Placing your donation is not the final step - there's more to do...
