@@ -22,14 +22,15 @@ If you received the voucher as a link (`https://play.google.com/redeem?code=…`
 
 ## Option 3: Redeem the code in DABdream+
 
-1. In DABdream+, open **Settings** and tap **DABdream+ Premium**.
-2. Tap the button with the price (**Unlock for …**, or **Buy for …** if you already use a Donation Key).
+1. Open DABdream+ and tap the **gear icon** (Settings) in the menu bar of the player.
+2. Scroll down to the section **DABdream+ Premium** and tap the entry **DABdream+ Premium**.
+3. In the dialog, tap the button with the price (**Unlock for 11,99 €**).
 
 <img src="assets/VoucherPremiumDialog.jpg" alt="DABdream+ Premium dialog" width="400">
 
-3. In the Google Play checkout, tap the current **payment method** and then **Redeem code**.
-4. Enter the code and tap **Redeem**. The price changes to 0 €.
-5. Complete the purchase.
+4. In the Google Play checkout, tap the current **payment method** and then **Redeem code**.
+5. Enter the code and tap **Redeem**. The price changes to 0 €.
+6. Complete the purchase.
 
 ## Open DABdream+
 
@@ -37,7 +38,7 @@ After redeeming in Google Play (option 1 or 2), open DABdream+ on that device.
 
 ⚠️ **Open the app within 3 days.** DABdream+ confirms the purchase to Google Play when it starts. Google Play cancels purchases that are not confirmed within 3 days.
 
-Then go to **Settings → DABdream+ Premium**. It shows that Premium is unlocked:
+Then tap the **gear icon** (Settings) in the menu bar of the player, scroll down to **DABdream+ Premium** and tap the entry. It shows that Premium is unlocked:
 
 <img src="assets/VoucherUnlocked.jpg" alt="Premium is unlocked" width="400">
 
@@ -47,4 +48,3 @@ If you used a [Donation Key](donationkey.md) before, Premium from Google Play re
 
 - **Premium does not show as unlocked:** check that the Google Play Store uses the same Google account you redeemed the voucher with. Close DABdream+ and open it again.
 - **The code is not accepted:** each code can be used only once and only until its end date.
-- **Head unit without Google Play:** a voucher can't be used there. Use a [Donation Key](donationkey.md) instead.
