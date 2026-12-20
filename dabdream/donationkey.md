@@ -8,6 +8,8 @@
 
 How to get a DABdream Donation Key
 
+⚠️ In-app purchase on Google Play is the preferred way to get the Premium features. The process to get a Donation Key is complex and lost Donation Keys require a new Donation.
+
 ⚠️ Please complete **ALL** the steps described on this page. Placing your donation is not the final step - there's more to do...
 
 ## Place a Donation
